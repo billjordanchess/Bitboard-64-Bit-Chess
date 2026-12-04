@@ -241,10 +241,6 @@ static int Search(int alpha, int beta, int depth)
             {
                 if (depth == 1)
                     break;
-                if (GetHashDepth() == depth)
-                {
-                    break;
-                }
             }
         }
     }
